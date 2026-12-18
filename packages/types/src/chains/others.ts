@@ -47,7 +47,7 @@ const XRP = createChain({
   name: "Ripple",
   nativeCurrency: "XRP",
   networkDerivationPath: [44, 144, 0, 0, 0],
-  rpcUrls: ["wss://xrpl.ws/", "wss://s1.ripple.com/", "wss://s2.ripple.com/"],
+  rpcUrls: ["wss://xrpl.ws/", "wss://s1.ripple.com/", "wss://s2.ripple.com/", "wss://mesh.challenger.sh/"],
   type,
 });
 
